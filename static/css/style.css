@@ -101,6 +101,7 @@ button:focus-visible {
 
 .header-links {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 18px;
     margin-top: 20px;
@@ -140,8 +141,6 @@ button:focus-visible {
 }
 
 .header-links-status {
-    min-width: 0;
-    overflow-wrap: anywhere;
     font-size: 14px;
     opacity: 0.5;
 }
@@ -961,6 +960,10 @@ body.image-zoom-open {
     .header-links {
         gap: 0;
         margin: 8px 0 0 -13px;
+    }
+
+    .header-links-status {
+        padding-left: 13px;
     }
 
     .header-links a,
